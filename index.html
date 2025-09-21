@@ -3,70 +3,284 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ahmer Faraz</title>
+    <title>Ahmer Faraz - Python Developer</title>
     <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
 </head>
-<body onresize="mobilesize()">
-  <div class="container">
-    <div class="navbar">
-        <img src="./images/Ahmer Faraz.png" alt="" id="logo" class="logo">
-        <h5 class="title"><span class="title1">| Ahmer</span> Faraz</h5>
-        <a href="#Header" class="menu-items">Home</a>
-        <a href="#About-Me" class="menu-items">About</a>
-        <a href="#Contact-Form" class="menu-items">Contact Me</a>
-    </div>   
-    <section id="Header">
-    <div class="header">
-     <h2 class="h2">Hello, it's me</h2>
-     <h1 class="h1">Ahmer Faraz<span class="comma">,</span></h1>
-     <p>A Web Developer with various skills in the field of web development.</p>
-     <button class="btnhead">Get Resume</button>
-     <button class="btnhead1">Contact Me</button>
+<body>
+    <div class="container">
+        <!-- Navigation -->
+        <nav class="navbar glass">
+            <div class="nav-content">
+                <div class="logo-section">
+                    <div class="logo-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <span class="title"><span class="title-accent">|</span> Ahmer Faraz</span>
+                </div>
+                <div class="nav-links">
+                    <a href="#header" class="menu-item">Home</a>
+                    <a href="#about" class="menu-item">About</a>
+                    <a href="#skills" class="menu-item">Skills</a>
+                    <a href="#projects" class="menu-item">Projects</a>
+                    <a href="#contact" class="menu-item">Contact</a>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <section id="header">
+            <div class="hero-content">
+                <h2 class="hero-greeting">Hello, I'm</h2>
+                <h1 class="hero-name">Ahmer Faraz</h1>
+                <p class="hero-description">
+                    Junior Python Developer specializing in Django, backend architecture, 
+                    and data-driven solutions. Building scalable systems that power the future. 
+                    Hands-on experience with Django Rest Framework.
+                </p>
+                <div class="hero-buttons">
+                    <a href="/assets/ahmer_resume.pdf" class="btn-primary hover-glow" download>
+                        <i class="fas fa-download"></i> Download Resume
+                    </a>
+                    <button class="btn-secondary hover-glow" onclick="scrollToSection('contact')">
+                        Contact Me
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about">
+            <div class="section-content">
+                <h2 class="section-title">About <span class="title-accent">Me</span></h2>
+                <div class="about-container">
+                    <div class="about-image glass-card">
+                        <div class="profile-placeholder">
+                            <i class="fas fa-code profile-icon"></i>
+                        </div>
+                    </div>
+                    <div class="about-text">
+                        <p class="about-description">
+                            <span class="quote-mark">"</span>
+                            I'm a passionate Python developer with 1 years of experience building 
+                            <span class="highlight">robust backend systems</span> and 
+                            <span class="highlight">machine learning solutions</span>. 
+                            Currently working as a Junior Python Developer at Yudiz Solutions Ltd, I specialize in creating 
+                            scalable applications that handle tons of requests daily.
+                            <br><br>
+                            My expertise spans from <span class="highlight">web development</span> 
+                            with Django and Flask to <span class="highlight">data science</span> 
+                            and AI implementation. I'm passionate about clean code, system design, 
+                            and leveraging Python's ecosystem to solve complex problems.
+                            <span class="quote-mark">"</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section">
+            <div class="section-content">
+                <h2 class="section-title">Technical <span class="title-accent">Expertise</span></h2>
+                <div class="skills-grid">
+                    <div class="skill-card glass-card hover-glow">
+                        <div class="skill-header">
+                            <i class="fab fa-python skill-icon"></i>
+                            <h3>Python</h3>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="95"></div>
+                        </div>
+                        <span class="skill-percent">90% Proficiency</span>
+                    </div>
+
+                    <div class="skill-card glass-card hover-glow">
+                        <div class="skill-header">
+                            <i class="fas fa-server skill-icon"></i>
+                            <h3>Django/Flask</h3>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="90"></div>
+                        </div>
+                        <span class="skill-percent">90% Proficiency</span>
+                    </div>
+
+                    <div class="skill-card glass-card hover-glow">
+                        <div class="skill-header">
+                            <i class="fas fa-database skill-icon"></i>
+                            <h3>PostgreSQL/MongoDB</h3>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="85"></div>
+                        </div>
+                        <span class="skill-percent">80% Proficiency</span>
+                    </div>
+
+                    <div class="skill-card glass-card hover-glow">
+                        <div class="skill-header">
+                            <i class="fas fa-robot skill-icon"></i>
+                            <h3>Machine Learning</h3>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="88"></div>
+                        </div>
+                        <span class="skill-percent">75% Proficiency</span>
+                    </div>
+
+                    <div class="skill-card glass-card hover-glow">
+                        <div class="skill-header">
+                            <i class="fas fa-chart-line skill-icon"></i>
+                            <h3>Data Analysis</h3>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="92"></div>
+                        </div>
+                        <span class="skill-percent">80% Proficiency</span>
+                    </div>
+
+                    <div class="skill-card glass-card hover-glow">
+                        <div class="skill-header">
+                            <i class="fas fa-cogs skill-icon"></i>
+                            <h3>API Development</h3>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="87"></div>
+                        </div>
+                        <span class="skill-percent">90% Proficiency</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects">
+            <div class="section-content">
+                <h2 class="section-title">Featured <span class="title-accent">Projects</span></h2>
+                <div class="projects-grid">
+                    <div class="project-card glass-card hover-glow">
+                        <div class="project-header">
+                            <h3 class="project-title">Stock Market Website</h3>
+                            <p class="project-description">
+                                Created a Django Stock analysis and alert system with live email alerts. Integrated Yahoo finance API for stock data.
+                            </p>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Django</span>
+                            <span class="tech-tag">Yahoo Finance</span>
+                            <span class="tech-tag">Html</span>
+                        </div>
+                        <button class="project-btn">
+                            <i class="fab fa-github"></i> View on GitHub
+                        </button>
+                    </div>
+
+                    <div class="project-card glass-card hover-glow">
+                        <div class="project-header">
+                            <h3 class="project-title">RESTful API Backend</h3>
+                            <p class="project-description">
+                                Scalable backend architecture and system for a smart bottle application managing the user's crytical data.
+                                Worked on this project during my current job. Handled cloud deployment on AWS EC2 and RDS.
+                            </p>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-tag">Django Rest Framework</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                            <span class="tech-tag">Redis</span>
+                            <span class="tech-tag">AWS EC2, RDS</span>
+                        </div>
+                        <button class="project-btn">
+                            <i class="fab fa-github"></i> View on GitHub
+                        </button>
+                    </div>
+
+                    <div class="project-card glass-card hover-glow">
+                        <div class="project-header">
+                            <h3 class="project-title">Live Event showcasing platform</h3>
+                            <p class="project-description">
+                              Created this for my current company where i made a django backend web app managing the file uploads and displaying the photos on the company TV's.
+                              Deployed on EC2 and S3.
+                            </p>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Django</span>
+                            <span class="tech-tag">AWS EC2, S3</span>
+                            <span class="tech-tag">Jinja</span>
+                        </div>
+                        <button class="project-btn">
+                            <i class="fab fa-github"></i> View on GitHub
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="section-content">
+                <h2 class="section-title"><span class="title-accent">Get</span> In Touch</h2>
+                <div class="contact-container">
+                    <div class="contact-info">
+                        <h3 class="contact-heading">Let's Connect</h3>
+                        <p class="contact-description">
+                            Ready to discuss your next Python project or collaboration? 
+                            I'm always excited to work on challenging problems and innovative solutions.
+                        </p>
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <i class="fas fa-envelope contact-icon"></i>
+                                <span>ahmerfaraz787@gmail.com</span>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fab fa-linkedin contact-icon"></i>
+                                <span>linkedin.com/in/ahmer-faraz-se-wd/</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form glass-card">
+                        <h3 class="form-title">Send Message</h3>
+                        <form class="contact-form-content">
+                            <div class="form-group">
+                                <label for="name">Name:</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email:</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message:</label>
+                                <textarea id="message" name="message" rows="4" required></textarea>
+                            </div>
+                            <button type="submit" class="form-submit hover-glow">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer glass">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <span class="footer-name">Ahmer Faraz</span>
+                </div>
+                <div class="social-icons">
+                    <a href="https://github.com/AhmerFaraz"><i class="fab fa-github social-icon"></i></a>
+                    <a href="https://www.linkedin.com/in/ahmer-faraz-se-wd/"><i class="fab fa-linkedin social-icon"></i></a>
+                    <a href="mailto:ahmerfaraz787@gmail.com"><i class="fas fa-envelope social-icon"></i></a>
+                </div>
+                <p class="footer-text">© 2025 Ahmer Faraz. All rights reserved.</p>
+            </div>
+        </footer>
     </div>
-    </section>
-    <section id="About-Me">
-    <div class="about-section">
-        <h1 class="aboutme">About <span class="about-color">Me</span></h1>
-        <div class="container1">
-            <img src="./images/studyimg.jpg" class="stdimg" alt="Book with Specs">
-            <p class="aboutinfo">
-            <span class="about-color1">"</span> I am currently pursuing my degree in Bachelor of Engineering from <span class="about-color">Computer Science & Engineering.</span> I have completed my Diploma in Computer Engineering. I am interested in <span class="about-color">Web Development</span> and learning new skills in different languages. <span class="about-color">"</span>
-            </p>
-        </div>
-    </div>
-    </section>
-    <section id="Contact-Form">
-    <div class="contact-me">
-        <h1 class="contactme"><span class="contactme-color">Contact</span> Me</h1>
-        <p class="contact-info">Send me messages and other stuff by filling your information.</p>
-        <div class="contact-form">
-            <h1 class="contacthead">Contact Me</h1>
-          <div class="contactme1">
-            <label for="Email">Name: </label><br>
-            <input type="text" name="email" id="input"><br>
-            <label for="Email">Email: </label><br>
-            <input type="email" name="email" id="input"><br>
-            <label for="Email">Phone No: </label><br>
-            <input type="number" name="phoneno" id="input"><br>
-            <label for="Email">City: </label><br>
-            <input type="text" name="city" id="input"><br>
-            <label for="Review">Enter Your Review: </label><br>
-            <input type="text" name="city" id="input"><br>
-            <input type="submit" id="submit-btn"> 
-          </div>
-        </div>
-    </div> 
-  </section>
-  <section id="Footer">
-    <div class="footer">
-        <h1 class="footer-info">.......................</h1>
-        <div class="icons">
-        <img src="./images/twitter.png" alt="" id="icon"><img src="./images/instagram.png" alt="" id="icon"><img src="./images/linkedin.png" alt="" id="icon"><img src="./images/whatsapp.png" alt="" id="icon">
-        <h2 class="footer-name">Ahmer Faraz</h2>
-    </div>
-    </div>
-  </section>
- </div>
- <script src="index.js"></script>
+
+    <script src="index.js"></script>
 </body>
 </html>
